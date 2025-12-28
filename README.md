@@ -4,7 +4,7 @@ My solution to the [Social proof section challenge on Frontend Mentor](https://w
 
 ## Live Demo
 
-[View Live Site]
+[View Live Site](https://marc-techdev.github.io/frontend-mentor-social-proof-section-master/)
 
 
 ## Built With
